@@ -1,0 +1,247 @@
+/* =====================================================
+   START GLOBAL THEME VARIABLES (LIGHT)
+   ===================================================== */
+
+:root {
+  /* Primary blue theme */
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  /* Light theme colors */
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+
+  --text: #0f172a;
+  --muted: #64748b;
+
+  --button-text: #ffffff;
+}
+
+/* =====================================================
+   END GLOBAL THEME VARIABLES (LIGHT)
+   ===================================================== */
+
+
+/* =====================================================
+   START DARK THEME
+   ===================================================== */
+
+.theme-toggle {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 1000;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+
+.theme-toggle:hover {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+body.dark {
+  --primary: #38bdf8;
+  --primary-hover: #0ea5e9;
+
+  --bg: #020617;
+  --card: #020617;
+  --border: #1e293b;
+  --shadow: 0 6px 14px rgba(0, 0, 0, 0.6);
+
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+
+  --button-text: #020617;
+}
+
+/* =====================================================
+   END DARK THEME
+   ===================================================== */
+
+
+/* =====================================================
+   START LOGOUT BUTTON
+   ===================================================== */
+
+.btn-logout {
+  border: 1px solid #ef4444;
+  background: transparent;
+  color: #ef4444;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-logout:hover {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.logout-float {
+  position: relative;
+  top: -25px;
+  right: 60px;
+}
+
+/* =====================================================
+   END LOGOUT BUTTON
+   ===================================================== */
+
+
+/* =====================================================
+   START BASE / RESET
+   ===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =====================================================
+   END BASE / RESET
+   ===================================================== */
+
+
+/* =====================================================
+   START HEADINGS
+   ===================================================== */
+
+.heading {
+  border-left: 5px solid var(--primary);
+  padding-left: 12px;
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* =====================================================
+   END HEADINGS
+   ===================================================== */
+
+
+/* =====================================================
+   START CARD CONTAINER
+   ===================================================== */
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+/* =====================================================
+   END CARD CONTAINER
+   ===================================================== */
+
+
+/* =====================================================
+   START GROUP / USER CARD
+   ===================================================== */
+
+.group-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.group-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.2);
+}
+
+/* =====================================================
+   END GROUP / USER CARD
+   ===================================================== */
+
+
+/* =====================================================
+   START BUTTONS
+   ===================================================== */
+
+.btn {
+  background: var(--primary);
+  color: var(--button-text);
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: var(--button-text);
+}
+
+/* =====================================================
+   END BUTTONS
+   ===================================================== */
+
+
+/* =====================================================
+   START CHAT ROOM
+   ===================================================== */
+
+.chat-title {
+  font-weight: 700;
+  font-size: 18px;
+  color: #0f766e;
+}
+
+.chat-sender {
+  font-size: 14px;
+  font-weight: 700;
+  color: #4338ca;
+}
+
+body.dark .chat-title,
+body.dark .chat-sender {
+  color: #7dd3fc;
+}
+
+/* =====================================================
+   END CHAT ROOM
+   ===================================================== */
